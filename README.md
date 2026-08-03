@@ -19,7 +19,7 @@
 
 ## About Me
 
-I'm a **Senior Team Lead & Full-Stack Developer** from Pakistan with **7+ years** of experience building enterprise-scale web applications. I specialize in the **React/Next.js/Node.js** ecosystem and have delivered **50+ production projects** for clients worldwide, including Canadian government projects and global SaaS platforms.
+I'm a **Senior Team Lead & Full-Stack Developer** from Pakistan with **8 years** of experience building enterprise-scale web applications. I specialize in the **React/Next.js/Node.js** ecosystem and have delivered **50+ production projects** for clients worldwide, including Canadian government projects and global SaaS platforms.
 
 - Currently **Senior Team Lead** at Inartia (USA, Remote)
 - **Top Rated** freelancer on Upwork with **100% Job Success** rate
