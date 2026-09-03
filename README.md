@@ -4,10 +4,11 @@
 
 ### Senior Team Lead & Full-Stack Developer
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arslan-ارسلان-5423b1240)
+[![Portfolio](https://img.shields.io/badge/Portfolio-C8956C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aliarslanzakirportfolio.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aliarslanzakir)
 [![Upwork](https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~012c165f44a345b11e)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aliarslanzakir@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aarslanzakir)
+
 
 <br/>
 
