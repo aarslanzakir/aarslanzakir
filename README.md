@@ -7,7 +7,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-C8956C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aliarslanzakirportfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aliarslanzakir)
 [![Upwork](https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~012c165f44a345b11e)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aliarslanzakir@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=aliarslanzakir@gmail.com&su=Project%20enquiry)
 
 
 <br/>
@@ -145,7 +145,7 @@ Full-stack tourism platform with booking management, vendor dashboards, and acco
 I'm always open to discussing new projects, creative ideas, or opportunities to be part of your team.
 
 [![Hire Me on Upwork](https://img.shields.io/badge/Hire_Me_on_Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~012c165f44a345b11e)
-[![Email Me](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aliarslanzakir@gmail.com)
+[![Email Me](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=aliarslanzakir@gmail.com&su=Project%20enquiry)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923004449205)
 
 <br/>
