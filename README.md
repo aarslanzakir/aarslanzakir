@@ -2,7 +2,7 @@
 
 # Hi, I'm Ali Arslan Zakir <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
 
-### Senior Team Lead & Full-Stack Developer
+### Full-Stack Developer (MERN & MEAN) | AI Automation & Integration | React, Next.js, Node.js
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-C8956C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://aliarslanzakirportfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aliarslanzakir)
